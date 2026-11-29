@@ -8,7 +8,7 @@ In mid-November 2026 I opened my calendar and found these dates sitting on top o
 
 | Date | What |
 |---|---|
-| **28 Nov 2026** | Final of the 7th Guangdong–Hong Kong–Macao Accounting Knowledge Competition (I'm team captain) |
+| **28 Nov 2026** | Final of the 7th Guangdong–Hong Kong–Macao Accounting Knowledge Competition (team captain) — Excellence Award, ¥5,000 prize |
 | **10 Dec 2026** | ACCA FR global exam |
 | **11 Dec 2026** | ACCA FM global exam |
 | **End of term** | Primary financial accounting final — date not fixed yet, but revision has to start now |
@@ -27,7 +27,8 @@ AI writing code is the easy part. Defining the problem clearly and bothering to 
 
 - [How I work with AI to get results](./HOW-I-WORK-WITH-AI.md) — my own words, nine rounds of rework, the calls I got wrong, and what was actually built at each step. **If you read one file, read this one.** (Fuller Chinese version [here](./HOW-I-WORK-WITH-AI.zh-CN.md))
 - [Four tools you can just open](./learning-tracks/README.md) — final exam / ACCA FR / ACCA FM / CPA tax
-- [The full competition story](./STORY.md) — from 1,472 questions to the provincial top 5
+- [The full competition story](./STORY.md) — from 1,472 questions to the provincial top 5 and the final's Excellence Award
+- [Full competition journey](./competition-journey.html) — final-stage timeline, retrospective, and STAR card (single HTML file, screenshot-ready)
 
 ## What you can take away
 
@@ -47,7 +48,7 @@ One small thing worth saying out loud: I also revised probability & statistics t
 
 | Line | When | What I built | Where it stands |
 |---|---|---|---|
-| Accounting competition | Final **28 Nov** | 1,472 questions regrouped by knowledge point + 13 module guides | Provincial top 5 of 200 teams; preparing for the final |
+| Accounting competition | Final **28 Nov** | 1,472 questions regrouped by knowledge point + 13 module guides | Provincial top 5 of 200 teams; **Excellence Award, ¥5,000** at the final |
 | Primary accounting final | End of term, date TBC | One offline page: 489 questions, 178 accounting entries | Working; new coursework still being added |
 | ACCA FR | **10 Dec** | Offline station + notes rewritten in my own words | In progress |
 | ACCA FM | **11 Dec** | Offline drill site + written-answer templates | In progress |
@@ -61,7 +62,7 @@ Most study material is in Chinese; the overviews and the collaboration notes are
 
 ## Where this repo started: competition prep
 
-Study materials from the 7th Guangdong–Hong Kong–Macao Accounting Knowledge Competition. Our team placed in the provincial top 5 out of 200 teams from 32 universities and advanced to the final on 2026-11-28. I was the team captain and produced the preparation materials.
+Study materials from the 7th Guangdong–Hong Kong–Macao Accounting Knowledge Competition. Our team placed in the provincial top 5 out of 200 teams from 32 universities, advanced to the final on 2026-11-28, and won the **Excellence Award (¥5,000 prize)**. I was the team captain and produced the preparation materials. See the [Full competition journey](./competition-journey.html) for the final-stage record.
 
 Besides the 13 module guides, this repo keeps the full production process: structured data for 1,472 questions, 24 processing scripts, and intermediate artifacts. The workflow applies to any exam where you need to digest a large question bank quickly.
 

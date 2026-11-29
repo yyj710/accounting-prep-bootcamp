@@ -189,7 +189,7 @@ I'm writing these down because they're more useful than the results:
 | | |
 |---|---|
 | Final-exam station | One 494 KB file, double-click to open, no install, no internet: **489 questions**, **178 entry templates**, mistake book (one-click redo, filter by source / chapter), skip marking, auto-saved progress |
-| Competition prep | 1,472 questions reorganised by knowledge point + 13 module guides; provincial top 5 of 200 teams, final on **28 Nov** |
+| Competition prep | 1,472 questions reorganised by knowledge point + 13 module guides; provincial top 5 of 200 teams, **Excellence Award (¥5,000)** at the final on 28 Nov; full final-stage record in [competition journey](./competition-journey.html) |
 | ACCA FR / FM | One offline practice site each, plus notes rewritten in the way I actually understand things (FR uses a five-block template: plain language / everyday example / how it connects / exam hint / common traps). **FR 10 Dec, FM 11 Dec — in progress** |
 | CPA tax | A practice site with a 5-chapter question bank |
 | This file | The nine rounds of judgement, rework and concrete steps above |
