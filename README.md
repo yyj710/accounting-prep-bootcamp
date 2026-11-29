@@ -27,8 +27,7 @@ AI writing code is the easy part. Defining the problem clearly and bothering to 
 
 - [How I work with AI to get results](./HOW-I-WORK-WITH-AI.md) — my own words, nine rounds of rework, the calls I got wrong, and what was actually built at each step. **If you read one file, read this one.** (Fuller Chinese version [here](./HOW-I-WORK-WITH-AI.zh-CN.md))
 - [Four tools you can just open](./learning-tracks/README.md) — final exam / ACCA FR / ACCA FM / CPA tax
-- [The full competition story](./STORY.md) — from 1,472 questions to the provincial top 5 and the final's Excellence Award
-- [Full competition journey](./competition-journey.html) — final-stage timeline, retrospective, and STAR card (single HTML file, screenshot-ready)
+- [What I prepared for this competition](./STORY.md) — the question bank, study site, research base, recitation handbook and debate scripts I made, all openable; provincial top 5 and final Excellence Award
 
 ## What you can take away
 
@@ -62,7 +61,7 @@ Most study material is in Chinese; the overviews and the collaboration notes are
 
 ## Where this repo started: competition prep
 
-Study materials from the 7th Guangdong–Hong Kong–Macao Accounting Knowledge Competition. Our team placed in the provincial top 5 out of 200 teams from 32 universities, advanced to the final on 2026-11-28, and won the **Excellence Award (¥5,000 prize)**. I was the team captain and produced the preparation materials. See the [Full competition journey](./competition-journey.html) for the final-stage record.
+Study materials from the 7th Guangdong–Hong Kong–Macao Accounting Knowledge Competition. Our team placed in the provincial top 5 out of 200 teams from 32 universities, advanced to the final on 2026-11-28, and won the **Excellence Award (¥5,000 prize)**. I was the team captain and produced the preparation materials. Everything I prepared (question bank, study site, research base, recitation handbook, debate scripts) is in [What I prepared for this competition](./STORY.md).
 
 Besides the 13 module guides, this repo keeps the full production process: structured data for 1,472 questions, 24 processing scripts, and intermediate artifacts. The workflow applies to any exam where you need to digest a large question bank quickly.
 
