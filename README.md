@@ -13,7 +13,7 @@ In mid-November 2026 I opened my calendar and found these dates sitting on top o
 | **11 Dec 2026** | ACCA FM global exam |
 | **End of term** | Primary financial accounting final — date not fixed yet, but revision has to start now |
 
-I'm a first-year student. Four deadlines within about five weeks, and what worried me wasn't that the material was hard — it was **revising the same accounting knowledge four times, each time from page one**. A separate pile of notes per exam, a separate round of highlighting, most of the time spent repeating myself.
+I'm a second-year student (enrolled in 2025). Four deadlines within about five weeks, and what worried me wasn't that the material was hard — it was **revising the same accounting knowledge four times, each time from page one**. A separate pile of notes per exam, a separate round of highlighting, most of the time spent repeating myself.
 
 So I stopped preparing by *subject* and started preparing by *topic*. How inventory is measured, when revenue is recognised, how statements are put together — the competition tests it, the final tests it, FR and FM test it too. Build it once, use it four times. For the final I just want a good grade; I'm not going to shout a target here. The part I actually worked hard on was making the material **something I'd willingly open every day**.
 
