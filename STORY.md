@@ -2,7 +2,9 @@
 
 > **中文版本 → [STORY.zh-CN.md](./STORY.zh-CN.md)**
 
-A record of the 7th Guangdong–Hong Kong–Macao Accounting Knowledge Competition. Result: out of 200 teams from 32 universities in Guangdong, our team placed in the provincial top 5 and advanced to the final on 2026-11-28. I was the team captain.
+A record of the 7th Guangdong–Hong Kong–Macao Accounting Knowledge Competition. Result: out of 200 teams from 32 universities in Guangdong, our team placed in the provincial top 5, advanced to the final, and won the **Excellence Award (¥5,000 prize)** on 2026-11-28. I was the team captain.
+
+> For the final-stage timeline (20–29 Nov), debate retrospective, and STAR card → [Full competition journey](./competition-journey.html)
 
 ## Why I did it
 
@@ -57,6 +59,8 @@ As captain, I distributed everything to my teammates, so the whole team prepared
 
 ## Result
 
-Provincial top 5, advanced to the final.
+Provincial top 5, advanced to the final, and won the **Excellence Award with a ¥5,000 prize**.
+
+The final stage (20–29 Nov) had a second track: research, debate, three full rebuilds, and revising CPA tax material the day before the competition. See the [Full competition journey](./competition-journey.html) for the timeline, retrospective, and STAR card.
 
 Everything produced along the way is in this repo: module guides in `markdown/`, Word versions in `word/`, and the question data, scripts, and intermediate artifacts in `archive/`.
