@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<title>11月27日，我还在核对CPA税法的分录 · 会计知识竞赛全记录</title>
+<style>
+*,*::before,*::after{box-sizing:border-box}
+:root{
+  --bg:#f6f4ef; --panel:#fffefa; --panel2:#f0ece3; --ink:#1c2530; --ink2:#3e4a59;
+  --muted:#707c8b; --line:#e3ddd1; --line2:#eee9de;
+  --brand:#1d3f68; --brand2:#356a9e; --brand-soft:#e8eef6;
+  --accent:#b0432f; --accent-soft:#fbece8;
+  --ok:#2c7a55; --ok-soft:#e7f3ec;
+  --gold:#9c7420; --gold-soft:#faf1dc;
+  --shadow:0 1px 2px rgba(28,37,48,.05),0 12px 30px -20px rgba(28,37,48,.35);
+  --r:14px;
+}
+html[data-theme=dark]{
+  --bg:#12161b; --panel:#1a2027; --panel2:#222a33; --ink:#e9e6df; --ink2:#c5c8cc;
+  --muted:#929cab; --line:#2d353e; --line2:#252c34;
+  --brand:#9cc3ec; --brand2:#8ab4e0; --brand-soft:#1c2b3c;
+  --accent:#e5836f; --accent-soft:#36221f;
+  --ok:#7cc594; --ok-soft:#1c2e23;
+  --gold:#dcb366; --gold-soft:#2f2818;
+  --shadow:0 1px 2px rgba(0,0,0,.3),0 12px 30px -20px rgba(0,0,0,.8);
+}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);overflow-x:hidden;
+  font:15.5px/1.82 -apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  -webkit-font-smoothing:antialiased}
+button{font:inherit;color:inherit;cursor:pointer;border:0;background:none}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+h1,h2,h3,h4{line-height:1.42;margin:0}
+p{margin:0 0 .85em}
+p:last-child{margin-bottom:0}
+::selection{background:var(--brand-soft);color:var(--brand)}
+
+.wrap{max-width:920px;margin:0 auto;padding:0 22px}
+.topbar{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:10px;padding:11px 0;
+  background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.topbar .brand{font-weight:800;font-size:14px;letter-spacing:.2px}
+.topbar .brand small{display:block;font-size:10.5px;color:var(--muted);font-weight:600;letter-spacing:.5px}
+.spacer{flex:1}
+.icon-btn{width:36px;height:36px;flex:none;border-radius:9px;display:grid;place-items:center;color:var(--ink2);font-size:15px}
+.icon-btn:hover{background:var(--panel2)}
+.icon-btn.on{background:var(--brand-soft);color:var(--brand)}
+
+/* hero */
+.hero{padding:56px 0 30px;border-bottom:1px solid var(--line)}
+.kicker{display:inline-flex;align-items:center;gap:7px;font-size:12px;font-weight:800;letter-spacing:1.2px;
+  color:var(--accent);text-transform:uppercase;margin-bottom:18px}
+.kicker::before{content:"";width:22px;height:2px;background:var(--accent);border-radius:2px}
+h1.head{font-size:clamp(28px,5.2vw,46px);line-height:1.28;letter-spacing:-1px;font-weight:850;margin-bottom:16px}
+h1.head em{font-style:normal;color:var(--accent)}
+.dek{font-size:clamp(15px,2.3vw,18px);color:var(--ink2);max-width:660px;line-height:1.8}
+.dek b{color:var(--ink)}
+.awards{display:flex;gap:10px;flex-wrap:wrap;margin-top:26px}
+.award{display:flex;align-items:center;gap:10px;background:var(--gold-soft);border:1px solid color-mix(in srgb,var(--gold) 30%,transparent);
+  border-radius:12px;padding:11px 16px}
+.award .medal{font-size:20px}
+.award b{display:block;font-size:15px;color:var(--gold)}
+.award span{display:block;font-size:11.5px;color:var(--muted)}
+.chips{display:flex;gap:7px;flex-wrap:wrap;margin-top:20px}
+.chip{font-size:11.8px;padding:4px 11px;border-radius:20px;background:var(--panel2);color:var(--ink2);border:1px solid var(--line2)}
+.chip.gold{background:var(--gold-soft);color:var(--gold);border-color:transparent;font-weight:700}
+.chip.ok{background:var(--ok-soft);color:var(--ok);border-color:transparent;font-weight:700}
+
+section{padding:38px 0}
+.sec-h{display:flex;align-items:baseline;gap:12px;margin-bottom:8px}
+.sec-h .num{font-size:12px;font-weight:800;color:var(--accent);letter-spacing:1px;font-variant-numeric:tabular-nums}
+.sec-h h2{font-size:clamp(20px,3.4vw,27px);letter-spacing:-.4px}
+.sec-sub{color:var(--muted);font-size:13.5px;margin:0 0 24px}
+
+/* timeline */
+.tl{position:relative;margin-top:8px;padding-left:6px}
+.tl::before{content:"";position:absolute;left:63px;top:8px;bottom:14px;width:2px;
+  background:linear-gradient(180deg,var(--line),var(--brand2) 45%,var(--accent) 88%,var(--gold));border-radius:2px}
+.tl-item{position:relative;display:grid;grid-template-columns:56px 1fr;gap:26px;padding:0 0 20px}
+.tl-date{text-align:right;padding-top:16px;font-size:12px;font-weight:800;color:var(--muted);font-variant-numeric:tabular-nums;line-height:1.5}
+.tl-date b{display:block;font-size:14px;color:var(--ink2)}
+.tl-dot{position:absolute;left:58px;top:19px;width:12px;height:12px;border-radius:50%;background:var(--panel);
+  border:2.5px solid var(--brand2);z-index:2}
+.tl-item.hot .tl-dot{border-color:var(--accent);background:var(--accent);box-shadow:0 0 0 5px var(--accent-soft)}
+.tl-item.win .tl-dot{border-color:var(--gold);background:var(--gold);box-shadow:0 0 0 5px var(--gold-soft)}
+.tl-card{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:15px 18px;box-shadow:var(--shadow)}
+.tl-item.hot .tl-card{border-color:color-mix(in srgb,var(--accent) 40%,var(--line))}
+.tl-item.win .tl-card{border-color:color-mix(in srgb,var(--gold) 55%,var(--line));background:linear-gradient(135deg,var(--panel),var(--gold-soft))}
+.tl-card h3{font-size:15.5px;margin-bottom:5px}
+.tl-card .meta{font-size:11.5px;color:var(--accent);font-weight:700;margin-bottom:7px;letter-spacing:.3px}
+.tl-item.win .tl-card .meta{color:var(--gold)}
+.tl-card p{font-size:13.6px;color:var(--ink2);margin:0}
+.tl-card .tag{display:inline-block;margin-top:9px;font-size:11px;padding:3px 9px;border-radius:16px;
+  background:var(--panel2);color:var(--muted)}
+.tl-card .tag.k{background:var(--brand-soft);color:var(--brand);font-weight:700}
+
+/* prose */
+.prose{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:30px 34px;box-shadow:var(--shadow)}
+.prose h3{font-size:19px;margin:32px 0 12px;padding-top:26px;border-top:1px solid var(--line2)}
+.prose h3:first-child{margin-top:0;padding-top:0;border-top:0}
+.prose h4{font-size:15.5px;margin:22px 0 8px;color:var(--brand)}
+.prose p{font-size:14.6px;color:var(--ink2)}
+.prose strong{color:var(--ink);font-weight:750}
+.prose .lead{font-size:16px;color:var(--ink);font-weight:600}
+.prose blockquote{margin:16px 0;padding:14px 18px;background:var(--panel2);border-left:3px solid var(--accent);
+  border-radius:0 10px 10px 0;font-size:14.4px;color:var(--ink2)}
+.prose .callout{background:var(--brand-soft);border:1px solid color-mix(in srgb,var(--brand2) 25%,transparent);
+  border-radius:12px;padding:16px 20px;margin:18px 0;font-size:14.2px;color:var(--ink2)}
+.prose .callout b{color:var(--brand)}
+.prose table{width:100%;border-collapse:collapse;margin:16px 0;font-size:13.4px}
+.prose th,.prose td{border:1px solid var(--line);padding:9px 11px;text-align:left;vertical-align:top}
+.prose th{background:var(--panel2);color:var(--ink);font-weight:750;white-space:nowrap}
+.prose td{color:var(--ink2)}
+.prose ul,.prose ol{margin:0 0 12px;padding-left:22px;color:var(--ink2);font-size:14.4px}
+.prose li{margin:5px 0}
+
+/* star */
+.star-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+.star{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:20px 22px;box-shadow:var(--shadow)}
+.star.s{border-top:4px solid var(--brand2)}
+.star.t{border-top:4px solid var(--accent)}
+.star.a{border-top:4px solid var(--brand)}
+.star.r{border-top:4px solid var(--gold);background:linear-gradient(135deg,var(--panel),var(--gold-soft))}
+.star .letter{font-size:12px;font-weight:850;letter-spacing:2px;color:var(--muted);margin-bottom:9px}
+.star.s .letter{color:var(--brand2)} .star.t .letter{color:var(--accent)}
+.star.a .letter{color:var(--brand)} .star.r .letter{color:var(--gold)}
+.star h4{font-size:16px;margin-bottom:9px}
+.star p,.star li{font-size:13.8px;color:var(--ink2)}
+.star ul{padding-left:19px;margin:0}
+.star li{margin:4px 0}
+.speak{margin-top:16px;background:var(--panel2);border:1px dashed var(--line);border-radius:12px;padding:18px 20px}
+.speak .lbl{font-size:11px;font-weight:800;letter-spacing:1px;color:var(--accent);margin-bottom:9px}
+.speak p{font-size:14.2px;color:var(--ink);line-height:1.85;margin:0}
+
+/* ending */
+.ending{text-align:center;padding:60px 0 46px;border-top:1px solid var(--line)}
+.ending .q{font-size:clamp(19px,3vw,26px);font-weight:800;letter-spacing:-.3px;margin-bottom:16px;line-height:1.6}
+.ending .q em{font-style:normal;color:var(--accent)}
+.ending p{color:var(--ink2);font-size:14.6px;max-width:600px;margin:0 auto 12px}
+.ending .foot{margin-top:30px;font-size:12px;color:var(--muted)}
+.back{display:inline-flex;align-items:center;gap:7px;font-size:13px;font-weight:700;color:var(--brand);
+  border:1px solid var(--line);border-radius:9px;padding:8px 14px;background:var(--panel);margin-top:18px}
+.back:hover{border-color:var(--brand2);text-decoration:none}
+
+@media(max-width:640px){
+  .star-grid{grid-template-columns:1fr}
+  .prose{padding:22px 20px}
+  .tl::before{left:9px}
+  .tl-item{grid-template-columns:1fr;gap:0;padding-left:30px;padding-bottom:16px}
+  .tl-date{text-align:left;padding-top:8px;margin-bottom:7px}
+  .tl-date b{display:inline;margin-left:6px}
+  .tl-dot{left:3px;top:12px}
+  .prose table{font-size:12px}
+  .prose th{white-space:normal}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="topbar">
+    <div class="brand">竞赛全记录<small>第七届粤港澳高校会计商业知识竞赛</small></div>
+    <div class="spacer"></div>
+    <button class="icon-btn" id="themeBtn" title="切换深浅色" aria-label="切换主题">◐</button>
+  </div>
+
+  <header class="hero">
+    <div class="kicker">A First-Year's October to November</div>
+    <h1 class="head">11月27日，我还在核对<em>CPA税法的分录</em>。<br>11月28日，我们拿了<em>优胜奖</em>。</h1>
+    <p class="dek">这不是一个"闭关冲刺拿奖"的故事。真实情况是：整个十一月我同时在跑四条线——期末、ACCA、CPA 税法、这次竞赛。<b>竞赛的时间是被切碎的，不是挤出来的。</b>下面是这段经历的完整记录：时间轴、复盘、以及可以直接讲给面试官听的 STAR 卡。</p>
+    <div class="awards">
+      <div class="award"><div class="medal">🏆</div><div><b>决赛优胜奖 · 5,000 元</b><span>2026-11-28 · 深圳大学丽湖校区</span></div></div>
+      <div class="award"><div class="medal">🎓</div><div><b>省赛 32 校 200 队进前五</b><span>我是队长，负责备赛资料生产与分发</span></div></div>
+    </div>
+    <div class="chips">
+      <span class="chip gold">大一 · 深大 ACCA 班</span>
+      <span class="chip">四线并行</span>
+      <span class="chip ok">单文件 · 离线可开</span>
+      <span class="chip">AI 协作</span>
+    </div>
+  </header>
+
+  <!-- 1 时间轴 -->
+  <section id="timeline">
+    <div class="sec-h"><span class="num">01</span><h2>时间轴：11月20日 → 11月29日</h2></div>
+    <p class="sec-sub">从拿到命题比例图，到决赛拿奖，再到全量留痕。标红的这两天是故事的转折点。</p>
+    <div class="tl">
+      <div class="tl-item">
+        <div class="tl-date"><b>11/20</b>周五</div><div class="tl-dot"></div>
+        <div class="tl-card"><div class="meta">调研</div><h3>先对齐，再动手</h3>
+          <p>拿到命题范围与比例图。没有直接开干——先复述目标、三问对齐才动手。交付事实底稿 292 行（每条带官方出处 + 12 项未核实）、可背压缩版 205 行。</p>
+          <span class="tag k">关键判断：命题主体是三地高校出题组，不是港澳办</span></div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-date"><b>11/21</b>周六</div><div class="tl-dot"></div>
+        <div class="tl-card"><div class="meta">辩论</div><h3>赛制截图推翻一切</h3>
+          <p>辩题确定：正方"大湾区应统一采用 IFRS"。按标准政策辩写了三柱结构，当晚拿到官方赛制截图——12 分钟：立论 4 + 自由辩 6 + 结辩 2，而且反方先结、正方后结。此前准备结构当场作废。</p>
+          <span class="tag k">改成正方终局收尾的打法 · 政治措辞铁律</span></div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-date"><b>11/24</b>周二</div><div class="tl-dot"></div>
+        <div class="tl-card"><div class="meta">精修</div><h3>压到 505 字，实测 1 分 57 秒</h3>
+          <p>最终作品精修，案例压成"一句做法 + 一句效果"。立论稿实测 609 字会超时，压到 505 字后 2 分钟内念完。做了逻辑诊断：发现两个案例放错层。</p>
+          <span class="tag">金山文档这次读到了 · 缺一手链接的表述未采信</span></div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-date"><b>11/25</b>周三</div><div class="tl-dot"></div>
+        <div class="tl-card"><div class="meta">纠错</div><h3>撑不住的案例，全部删掉重找</h3>
+          <p>江波龙的交付提速来自地理协作，深中通道是类比冒充因果——都不携带"准则统一"这个变量。全部删掉，换成力勤资源公告、安永署名文、比亚迪配售。</p>
+          <span class="tag k">稿子里只留正面举证，不写"这不是因果"自我削弱</span></div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-date"><b>11/26</b>周四</div><div class="tl-dot"></div>
+        <div class="tl-card"><div class="meta">对抗</div><h3>自己扮反方，逼问增量收益</h3>
+          <p>按目前文档做逻辑诊断（论点赞数不一致、CAS 回防自相矛盾等），又站到反方做对抗演练——最强一击是逼正方交出"增量收益"的硬数字。</p>
+          <span class="tag">诊断留记录，负面判断不写进上场稿</span></div>
+      </div>
+      <div class="tl-item hot">
+        <div class="tl-date"><b>11/27</b>周五</div><div class="tl-dot"></div>
+        <div class="tl-card"><div class="meta">就在比赛前一天 · 我还在做 CPA 税法</div><h3>58 道客观题纠错，5 道分录重写</h3>
+          <p>没有专门冲刺。全天在核对 CPA 税法第 5 章作业：58 道客观题挑出 3 道答案错误，5 道业务题分录按官方答案重写，跑完 35 项断言，把标记改成"已按官方参考答案核对"。</p>
+          <span class="tag k">多线并行的真实状态</span></div>
+      </div>
+      <div class="tl-item win">
+        <div class="tl-date"><b>11/28</b>周六</div><div class="tl-dot"></div>
+        <div class="tl-card"><div class="meta">决赛 · 14:30 · 深圳大学丽湖校区</div><h3>优胜奖 · 5,000 元</h3>
+          <p>三环节：主题辩论、抢答、风险题。10 队分 5 组，每组 12 分钟。最终拿到优胜奖和 5,000 元奖金。</p>
+          <span class="tag k">结果，但不是故事的高潮</span></div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-date"><b>11/29</b>周日</div><div class="tl-dot"></div>
+        <div class="tl-card"><div class="meta">沉淀</div><h3>全部过程同步 GitHub</h3>
+          <p>把从调研到对抗的全过程日志、诊断与思考补进仓库，三个分支全部推送远端。留下能复用的方法论，不只是奖状。</p>
+          <span class="tag">过程留痕 · 只收自产 md</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2 长文 -->
+  <section id="story">
+    <div class="sec-h"><span class="num">02</span><h2>复盘：真正让这个故事成立的，是三次推倒重来</h2></div>
+    <p class="sec-sub">不是"努力就有回报"。是把事情做对的那几个瞬间。</p>
+    <div class="prose">
+      <p class="lead">11月27日，我在改第5章负债作业。11月28日下午2:30，我在深圳大学丽湖校区的决赛现场。中间没有闭关，没有临时抱佛脚——只有一套被反复推翻、又反复重建的工作方法。</p>
+
+      <h3>一、赛制截图推翻一切</h3>
+      <p>最开始我按标准政策辩来准备：一辩立论加质询、四辩结辩，一套很"正规"的结构。直到 11 月 21 日晚，用户给了赛前讲解会的官方截图——实际赛制是 12 分钟一组：立论 4 分钟（双方各 2 分钟，正方先）、自由辩论 6 分钟（双方各 3 分钟交替，每次发言不超过 30 秒）、结辩 2 分钟，而且<strong>反方先结、正方后结</strong>。</p>
+      <p>这意味着之前整套结构作废。更关键的是：正方结辩最后发言，等于有终局收尾的优势，得设计成定调而不是重复。我把整个准备重构了一遍，改成正方终局收尾的打法。</p>
+      <div class="callout">这一课的收获不是"赛制要看清楚"，而是<b>在信息不全的时候，任何看似专业的结构都是在赌</b>。宁可晚一点定稿，也要先拿到权威口径。</div>
+
+      <h3>二、链接归因纠错：数字必须挂一手出处</h3>
+      <p>辩论稿里有一组硬数据："4,000+ 只基金、1,600+ 家赴港企业、近四成 A+H 公司"。初稿把这些数字挂在了一篇转载报道上。逐条访问后发现——转载版缺了关键段落，真实出处是财政部会计司官网的原文。</p>
+      <p>同类问题还有两处：一条欧盟链接是省略号占位符；"资本成本显著下降"这个说法来自第三方数据库，不是一手来源。处理原则很简单：<strong>数字与官方原文链接一一对应，逐条访问核实；转载版一律以官网原文为准；第三方数据库实证不入稿。</strong></p>
+      <div class="callout">这件事让我把一条规矩固化下来：<b>省略号链接等于未核实，转载版可能缺段，第三方数字不入稿。</b>它后来在 CPA 税法、ACCA 的资料整理里也一直在用。</div>
+
+      <h3>三、案例必须自己携带论点里的变量</h3>
+      <p>这是最反直觉的一次纠错。我在稿子里放了两个"看起来很对"的案例：一个是深圳的存储企业，用它证明"准则统一降低交易成本"；另一个是横贯珠江口的超级工程，用它证明"统一吸引资本"。</p>
+      <p>逻辑诊断的结论很扎心：<strong>案例本身没错，但放错了层。</strong>那家企业的交付提速来自地理协作和产业分工，因果链里根本没有"会计准则"这个变量——它只能证明"要素流动有好处"，证明不了"统一准则有好处"。超级工程则是类比冒充因果：物理壁垒靠投资解决，信息壁垒靠统一口径解决，成本结构完全不同。</p>
+      <p>更麻烦的是，我一度在稿子里写"这是类比不是因果、不承担举证责任"——想用诚实来防守。用户一句话点醒：<strong>没必要说自己不行，不行的论据就删掉，继续找。</strong>于是两个案例全删，换成真正携带"准则统一"变量的：一家公司的港交所公告里写明"两准则已实质性趋同→统一一套报表、精简编制流程"，以及安永合伙人署名文讲 IFRS 降低海外投资者信息成本，配比亚迪 H 股配售作实证。</p>
+      <div class="callout">边界判断应该放在选论据的时候（内部完成），不应该写进稿子。<b>稿子里只留正面举证。</b>这条现在是我做所有材料的默认规则。</div>
+
+      <h3>结果，以及真正留下来的东西</h3>
+      <p>决赛拿了优胜奖，5,000 元。但我并不觉得那是这个故事的高潮。</p>
+      <p>真正留下来的，是那套被反复推翻后站稳的方法：<strong>先对齐需求再动手；事实挂一手出处；案例必须自带论点里的变量；写不出正面举证就删掉重找。</strong>比赛前一天我还在核对 CPA 税法的分录，不是时间管理失败，而是这套方法本来就是为了在多线并行里省时间——同一份资料，换个场合再用一遍。</p>
+      <p>下学期考 CPA、考 ACCA、期末，还在用同一套。</p>
+    </div>
+  </section>
+
+  <!-- 3 STAR -->
+  <section id="star">
+    <div class="sec-h"><span class="num">03</span><h2>STAR 卡：可以直接讲给面试官听</h2></div>
+    <p class="sec-sub">四格对应情境 / 任务 / 行动 / 结果，下面还附一段 40 秒口述稿。</p>
+    <div class="star-grid">
+      <div class="star s"><div class="letter">S · SITUATION</div><h4>情境</h4>
+        <p>我是一名大一 ACCA 班学生，2026 年 11 月同时面对四场考试：会计知识竞赛决赛、初级财务会计学期末、ACCA FR、ACCA FM，还有 CPA 税法在并行推进。竞赛从广东省 32 所学校、200 支队伍中进了前五，我担任队长。</p>
+      </div>
+      <div class="star t"><div class="letter">T · TASK</div><h4>任务</h4>
+        <p>我要带全队准备决赛——主题辩论、抢答、风险题三个环节，同时不能耽误其余三条主线。核心矛盾不是"题有多难"，而是同一套知识会不会被我从第一页开始复习四遍。</p>
+      </div>
+      <div class="star a"><div class="letter">A · ACTION</div><h4>行动</h4>
+        <ul>
+          <li>按知识点而非科目组织资料，整理一次，多场复用；</li>
+          <li>每次动手前先对齐需求，避免方向错误导致返工；</li>
+          <li>拿到官方赛制截图后，当场推翻作废的结构重建；</li>
+          <li>所有数字挂官方原文链接，逐条访问核实；</li>
+          <li>删掉不携带论点变量的案例，换成真因果；</li>
+          <li>自己扮反方做对抗演练，逼出论证漏洞。</li>
+        </ul>
+      </div>
+      <div class="star r"><div class="letter">R · RESULT</div><h4>结果</h4>
+        <p>决赛拿到优胜奖和 5,000 元奖金。更重要的是沉淀了一套可复用的工作方法——先对齐、一手出处、案例自带变量、只留正面举证——下学期考 CPA、ACCA、期末仍在用，并把全过程留痕在 GitHub 仓库。</p>
+      </div>
+    </div>
+    <div class="speak">
+      <div class="lbl">40 秒口述稿</div>
+      <p>我是深大 ACCA 班大一学生。去年十一月我同时赶四场考试，还是会计知识竞赛的队长。最大的挑战不是题目难，是同一套知识被我从头复习四遍。我做了三件事：按知识点而不是按科目整理资料，一次整理多场复用；每次动手前先确认需求，并在拿到官方赛制后推翻重做了整套准备；所有论据逐条核实到官方一手出处，撑不住的案例直接删掉重找。最后我们从两百支队伍里进了省前五，决赛拿了优胜奖和五千元奖金。但真正留下来的，是那套被反复推翻后站稳的方法——它现在还在帮我准备 CPA 和期末。</p>
+    </div>
+  </section>
+
+  <footer class="ending">
+    <div class="q">5000 元是终点吗？<br>不是。<em>留下的是那套东西。</em></div>
+    <p>先对齐需求再动手、事实挂一手出处、案例自带变量、写不出正面举证就删掉重找。这些东西下学期还在用——竞赛只是一场比赛，方法是长期资产。</p>
+    <a class="back" href="./README.zh-CN.md">← 回到项目主页</a>
+    <div class="foot">第七届粤港澳高校会计商业知识竞赛 · 全过程记录 · 2026-11</div>
+  </footer>
+</div>
+<script>
+(function(){
+  var b=document.getElementById('themeBtn'),h=document.documentElement;
+  try{var s=localStorage.getItem('cj-theme');if(s)h.setAttribute('data-theme',s)}catch(e){}
+  function sync(){b.textContent=h.getAttribute('data-theme')==='dark'?'☀':'◐';b.classList.toggle('on',h.getAttribute('data-theme')==='dark')}
+  sync();
+  b.addEventListener('click',function(){
+    var n=h.getAttribute('data-theme')==='dark'?'light':'dark';
+    h.setAttribute('data-theme',n);try{localStorage.setItem('cj-theme',n)}catch(e){}sync();
+  });
+})();
+</script>
+</body>
+</html>
